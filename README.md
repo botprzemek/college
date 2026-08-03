@@ -13,58 +13,74 @@ This repository consists Computer Science content from my lectures at College, m
 
 Two main directories separate lecture notes and lab exercises.
 
-- [MIT Exercises](#mit-c-development)
-- [College Semester 1](#college-semester-1)
-- [College Semester 2](#college-semester-2)
+- [Computer Science - College Projects](#computer-science---college-projects)
+  - [Lab Exercises](#lab-exercises)
+    - [PRINCETON - Algorithms pt I \& II](#princeton---algorithms-pt-i--ii)
+    - [MIT C Development](#mit-c-development)
+    - [College Semester 1](#college-semester-1)
+    - [College Semester 2](#college-semester-2)
+  - [Contributors](#contributors)
+  - [License](#license)
 
-#### MIT C Development
+### PRINCETON - Algorithms pt I & II
 
-| No. | Topic             | Projects                   |
-|:---:|-------------------|----------------------------|
-|  1  | Core C            | Memory allocation          |
-|  2  | Core C            | Recursion                  |
-|  3  | Core C            | Amazing numbers            |
-|  1  | Data Structures   | Pointers usage             |
-|  2  | Data Structures   | Unions usage               |
-|  3  | Data Structures   | Structs usage              |
-|  4  | Data Structures   | Linked list implementation |
-|  5  | Data Structures   | Binary tree implementation |
-|  1  | Memory Management | Pointer reference          |
-|  2  | Memory Management | String operations          |
-|  3  | Memory Management | Sorting arrays             |
-|  4  | Memory Management | Filling arrays             |
+|  No.  | Topic    | Projects               |
+| :---: | -------- | ---------------------- |
+|   1   | Module 2 | Quick Find             |
+|   2   | Module 2 | Quick Union            |
+|   3   | Module 2 | Quick Union (Improved) |
+|   4   | Module 3 | TODO                   |
+|   5   | Module 3 | TODO                   |
+|   6   | Module 3 | TODO                   |
 
-#### College Semester 1
+### MIT C Development
 
-| No. | Topic | Projects              |
-|:---:|-------|-----------------------|
-|  1  | Exam  | Average measurements  |
-|  2  |       | Matrix implementation |
+|  No.  | Topic             | Projects                   |
+| :---: | ----------------- | -------------------------- |
+|   1   | Core C            | Memory allocation          |
+|   2   | Core C            | Recursion                  |
+|   3   | Core C            | Amazing numbers            |
+|   1   | Data Structures   | Pointers usage             |
+|   2   | Data Structures   | Unions usage               |
+|   3   | Data Structures   | Structs usage              |
+|   4   | Data Structures   | Linked list implementation |
+|   5   | Data Structures   | Binary tree implementation |
+|   1   | Memory Management | Pointer reference          |
+|   2   | Memory Management | String operations          |
+|   3   | Memory Management | Sorting arrays             |
+|   4   | Memory Management | Filling arrays             |
 
-#### College Semester 2
+### College Semester 1
 
-| No. |      Topic      | Projects                          |
-|:---:|:---------------:|-----------------------------------|
-|  1  |      Exam       | Basketball Team management system |
-|  2  |     Arrays      | Income calculator                 |
-|  3  |     Arrays      | Pointer iterator                  |
-|  4  |     Arrays      | Character manipulation            |
-|  5  |       OOP       | Car fuel calculator               |
-|  6  |       OOP       | Shapes with inheritance           |
-|  7  | Data Structures | Library with struct               |
-|  8  | Data Structures | Queue implementation              |
-|  9  | Data Structures | Stack implementation              |
-| 10  | Math Functions  | Linear function                   |
-| 11  | Math Functions  | Quadratic function                |
-| 12  | Math Functions  | Range of values                   |
-| 13  | Math Functions  | Shapes equations                  |
-| 14  |    Recursion    | Direct                            |
-| 15  |    Recursion    | Indirect                          |
-| 16  |    Recursion    | Nested                            |
-| 17  |    Recursion    | Factorial implementation          |
-| 18  |    Recursion    | Fibonacci equation                |
-| 19  |    Recursion    | Hanoi tower                       |
-| 20  |    Recursion    | Sierpinski triangle               |
+|  No.  | Topic | Projects              |
+| :---: | ----- | --------------------- |
+|   1   | Exam  | Average measurements  |
+|   2   |       | Matrix implementation |
+
+### College Semester 2
+
+|  No.  |      Topic      | Projects                          |
+| :---: | :-------------: | --------------------------------- |
+|   1   |      Exam       | Basketball Team management system |
+|   2   |     Arrays      | Income calculator                 |
+|   3   |     Arrays      | Pointer iterator                  |
+|   4   |     Arrays      | Character manipulation            |
+|   5   |       OOP       | Car fuel calculator               |
+|   6   |       OOP       | Shapes with inheritance           |
+|   7   | Data Structures | Library with struct               |
+|   8   | Data Structures | Queue implementation              |
+|   9   | Data Structures | Stack implementation              |
+|  10   | Math Functions  | Linear function                   |
+|  11   | Math Functions  | Quadratic function                |
+|  12   | Math Functions  | Range of values                   |
+|  13   | Math Functions  | Shapes equations                  |
+|  14   |    Recursion    | Direct                            |
+|  15   |    Recursion    | Indirect                          |
+|  16   |    Recursion    | Nested                            |
+|  17   |    Recursion    | Factorial implementation          |
+|  18   |    Recursion    | Fibonacci equation                |
+|  19   |    Recursion    | Hanoi tower                       |
+|  20   |    Recursion    | Sierpinski triangle               |
 
 ## Contributors
 
