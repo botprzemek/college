@@ -1,5 +1,5 @@
-import { create, find, union } from "~/module-1-1/quickFind";
-import { pipe } from "~/shared";
+import { create, find, union } from "~/functional/module-1-2/quickFind";
+import { pipe } from "~/functional/shared";
 
 import { expect } from "chai";
 

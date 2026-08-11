@@ -1,15 +1,10 @@
-import {
-    create,
-    find,
-    union,
-    type WeightedQuickUnionState,
-} from "~/module-1-1/quickUnion.weighted";
-import { pipe } from "~/shared";
+import { create, find, union } from "~/functional/module-1-2/quickUnion";
+import { pipe } from "~/functional/shared";
 
 import { expect } from "chai";
 
-describe("Weighted Quick Union Algorithm", () => {
-    let initial: WeightedQuickUnionState;
+describe("Quick Union Algorithm", () => {
+    let initial: ReadonlyArray<number>;
 
     beforeEach(() => {
         initial = create(5);
@@ -69,20 +64,11 @@ describe("Weighted Quick Union Algorithm", () => {
             const qfNext = union(0, 1)(initial);
 
             expect(find(0, 1)(initial)).to.be.false;
-            expect(initial).to.deep.equal({
-                parent: [0, 1, 2, 3, 4],
-                size: [1, 1, 1, 1, 1],
-            });
+            expect(initial).to.deep.equal([0, 1, 2, 3, 4]);
 
             expect(find(0, 1)(qfNext)).to.be.true;
-            expect(qfNext).to.deep.equal({
-                parent: [0, 0, 2, 3, 4],
-                size: [2, 1, 1, 1, 1],
-            });
-            expect(initial).to.deep.equal({
-                parent: [0, 1, 2, 3, 4],
-                size: [1, 1, 1, 1, 1],
-            });
+            expect(qfNext).to.deep.equal([1, 1, 2, 3, 4]);
+            expect(initial).to.deep.equal([0, 1, 2, 3, 4]);
         });
 
         it("should return a new QuickUnion instance on union", () => {
